@@ -1,0 +1,6 @@
+@LineBotWithMemory_HostAddress = http://localhost:5186
+
+GET {{LineBotWithMemory_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
